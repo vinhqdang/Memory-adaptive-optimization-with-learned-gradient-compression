@@ -1,0 +1,56 @@
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.21.0
+
+# Data manipulation and analysis
+pandas>=1.3.0
+scipy>=1.7.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# System monitoring
+psutil>=5.8.0
+
+# Progress bars and utilities  
+tqdm>=4.62.0
+
+# Development and testing
+pytest>=6.2.0
+pytest-cov>=2.12.0
+
+# Jupyter notebook support (optional)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Additional scientific computing
+scikit-learn>=1.0.0
+
+# Memory profiling (optional)
+memory-profiler>=0.60.0
+
+# Machine Learning and NLP
+transformers>=4.30.0
+datasets>=2.10.0
+tokenizers>=0.13.0
+
+# Quantization and compression (optional, requires CUDA)
+# bitsandbytes>=0.41.0  # Install manually: pip install bitsandbytes
+
+# Configuration management
+pyyaml>=6.0
+
+# Distributed training (optional)
+accelerate>=0.20.0
+
+# Weights and Biases (optional)
+wandb>=0.15.0
+
+# Additional utilities
+peft>=0.4.0  # For LoRA
+einops>=0.6.0  # For tensor operations
+
+# For CUDA support (install appropriate version)
+# torch with CUDA: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
